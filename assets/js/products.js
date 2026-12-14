@@ -12,38 +12,20 @@ window.WK_PRODUCTS = [
   "variantId": 0
  },
  {
+  "id": "fukusen-kama-set",
+  "name": "ふくせん釜 一式（ふくせん釜 黒・低い／台皿 黒柚子※彫有／火皿 黒そば）",
+  "code": "Y1024AA ／ C1187RA104 ／ Z1552RA101",
+  "size": "",
+  "price": 6435,
+  "provisional": true,
+  "variantId": 0
+ },
+ {
   "id": "gratin-nabe",
   "name": "グラタン鍋 黒柚子",
   "code": "Z1261RA105",
   "size": "120×112×60",
   "price": 3025,
-  "provisional": false,
-  "variantId": 0
- },
- {
-  "id": "daizara",
-  "name": "台皿 黒柚子※彫有",
-  "code": "C1187RA104",
-  "size": "",
-  "price": 1980,
-  "provisional": false,
-  "variantId": 0
- },
- {
-  "id": "hizara",
-  "name": "火皿 黒そば",
-  "code": "Z1552RA101",
-  "size": "",
-  "price": 605,
-  "provisional": false,
-  "variantId": 0
- },
- {
-  "id": "fukusen-kama",
-  "name": "ふくせん釜 黒・低い",
-  "code": "Y1024AA",
-  "size": "105×105×H100",
-  "price": 3850,
   "provisional": false,
   "variantId": 0
  },
