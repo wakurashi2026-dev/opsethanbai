@@ -33,7 +33,7 @@ function buildSets(){var g=$('set-grid');S.forEach(function(x){
   var slot=el('div');slot.setAttribute('data-slot',x.id);b.append(slot);li.append(im,b);if(feat)$('featured').append(li);else g.append(li);});
   var d=document.querySelector('.more-sets summary');if(d)d.textContent='ほかのおすすめセット（'+g.children.length+'）';}
 function slot(id){return document.querySelector('[data-slot="'+id+'"]');}
-function renderSlots(){document.querySelectorAll('[data-card]').forEach(function(e){e.classList.toggle('is-sel',!!state[e.getAttribute('data-card')]);});Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
+function renderSlots(){var md=document.querySelector('.more-sets');if(md&&S.some(function(x){return x.id!==C.featuredSetId&&state[x.id];}))md.open=true;document.querySelectorAll('[data-card]').forEach(function(e){e.classList.toggle('is-sel',!!state[e.getAttribute('data-card')]);});Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
   if(state[id]){s.append(qtyCtl(id,'s'));}else{var b=el('button','btn btn-add',CAT[id].items?'このセットを選ぶ':'選ぶ');b.type='button';
     b.setAttribute('aria-label',CAT[id].name+'を選ぶ');b.setAttribute('data-add',id);b.onclick=function(){change(id,1,'s'+id+'p');};s.append(b);}});}
 function renderCart(){var c=$('cart-body');c.textContent='';var ids=Object.keys(state);
