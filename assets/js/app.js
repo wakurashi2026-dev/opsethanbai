@@ -50,9 +50,9 @@ function render(){renderSlots();renderCart();renderBar();}
 function lines(){var L=[];Object.keys(state).forEach(function(id){L.push({v:CAT[id].variantId,q:state[id]});});
   if(hasSet()&&C.bookVariantId)L.push({v:C.bookVariantId,q:1});return L;}
 function checkout(){var err=$('cart-err');err.hidden=true;
-  var L=lines();var ready=C.storeDomain&&L.length&&L.every(function(l){return l.v>0;});
+  var L=lines();var ready=C.storeDomain&&L.length&&L.every(function(l){return l.v>0;})&&!(hasSet()&&!C.bookVariantId);
   if(!ready){$('cart-demo').hidden=false;return;}
-  $('cart-demo').hidden=true;
+  $('cart-demo').hidden=true;$('checkout').disabled=true;
   var url='https://'+C.storeDomain+'/api/'+C.apiVersion+'/graphql.json';
   var h={'Content-Type':'application/json'};if(C.storefrontToken)h['X-Shopify-Storefront-Access-Token']=C.storefrontToken;
   var q='mutation($i:CartInput!){cartCreate(input:$i){cart{checkoutUrl}userErrors{message}}}';
