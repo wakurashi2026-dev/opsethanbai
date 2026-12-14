@@ -9,8 +9,6 @@ G = {'dashi': '01', 'takujo': '02', 'nabe': '03', 'mushiki': '04', 'sushi': '05'
 C = {
  'dashipot': ('dashi', [(704,342,190,152)]),
  'hanabishi': ('mukozuke', [(544,452,150,88)]),
- 'mushikago-cream': ('mukozuke', [(494,140,100,85)]),
- 'mushinabe-kuroraku': ('mukozuke', [(277,380,100,108)]),
  'tenohira': ('dashi', [(483,437,118,80)]),
  'hashi': ('dashi', [(180,427,84,46)]),
  'tanagokoro-1': ('dashi', [(422,276,74,94)]),
