@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>選んで贈る｜和季づき</title>
+<meta name="description" content="料理人・野﨑洋光と有田焼で贈る、日々のうつわ。お好みのうつわを選んで、ご自分だけのギフトに。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-row">
+    <nav class="head-nav" aria-label="ページ内の目次"><a href="#choose">CHOOSE</a><a href="#sets">SET</a></nav>
+    <a class="head-logo" href="./" aria-label="和季づき トップへ"><img src="assets/img/logo.webp" alt="和季づき" width="1280" height="480"></a>
+    <a class="head-cart" href="#cart">CART<span id="head-count" aria-live="polite"></span></a>
+  </div>
+</header>
+
+<main>
+<section class="intro">
+  <div class="col">
+    <h1 class="intro-catch">季節は、いつもの食卓にあった</h1>
+    <p class="intro-sub">料理人野﨑洋光と有田焼で贈る、日々のうつわ<br>和に気づく、コラボレーションギフト</p>
+    <p class="intro-note" data-provisional>【仮】このページは「うつわを選んで贈る」ための構成案です。文言・写真・価格は仮のものを含みます。</p>
+  </div>
+</section>
+
+<section id="choose" class="sec">
+  <div class="col col-wide">
+    <h2 class="sec-title">CHOOSE<span>うつわを選ぶ</span></h2>
+    <p class="sec-lead" data-provisional>【仮】お好きなうつわを、お好きなだけ。合計が <span data-threshold></span> 円（税込）以上で、野﨑洋光の手書きレシピと送料無料をご案内します。</p>
+    <ul class="grid" id="product-grid"></ul>
+  </div>
+</section>
+
+<section id="sets" class="sec sec-paper">
+  <div class="col col-wide">
+    <h2 class="sec-title">SET<span>おすすめセット</span></h2>
+    <p class="sec-lead" data-provisional>【仮】選びきれないときは、六つのしつらえから。おすすめセットには、特典として野﨑洋光の本が付きます。</p>
+    <ul class="sets" id="set-grid"></ul>
+  </div>
+</section>
+
+<section id="cart" class="sec">
+  <div class="col">
+    <h2 class="sec-title">CART<span>選んだもの</span></h2>
+    <div id="cart-body"></div>
+    <p class="cart-demo" id="cart-demo" hidden>見本表示：Shopify のストアがまだつながっていないため、購入には進めません（assets/js/config.js の storeDomain と商品の variantId を入れると動きます）。</p>
+    <button class="btn btn-solid" id="checkout" type="button">ご注文へ進む</button>
+    <p class="cart-err" id="cart-err" role="alert" hidden></p>
+  </div>
+</section>
+</main>
+
+<div class="budget" id="budget" role="region" aria-label="予算バー">
+  <div class="budget-in">
+    <div class="budget-text">
+      <span class="budget-total">合計 <b id="b-total">0</b> 円<small>（税込）</small></span>
+      <span class="budget-msg" id="b-msg" aria-live="polite"></span>
+    </div>
+    <div class="budget-track" aria-hidden="true"><div class="budget-fill" id="b-fill"></div></div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="col col-wide">
+    <p class="foot-note"><span>運営：川本治兵衛商店</span>　<span>窯元：福泉窯</span>　<span>料理人：野﨑洋光</span></p>
+    <p class="copy">© 2026 和季づき</p>
+  </div>
+</footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
