@@ -1,5 +1,5 @@
-/* 商品データ。価格は akarinomane の main（PR #110）の税込価格。
-   provisional: true は仮（価格が未入力のため 2,200円を仮に入れている／其の五も仮）。
+/* 商品データ。価格は「価格入力シート」（12/14、すべて税抜）を税込（×1.1）にしたもの。
+   provisional: true は仮（其の五の寿司千代口・まがたま千代口は、シートの行とサイトの商品の対応が未確認）。
    variantId は Shopify の商品バリアント ID（数字）。ストアができたら入れる。0 のあいだは見本表示。 */
 window.WK_PRODUCTS = [
  {
@@ -7,8 +7,8 @@ window.WK_PRODUCTS = [
   "name": "ふくせん釜 一式（アルミコンロ周り）",
   "code": "Y1024AA ほか",
   "size": "",
-  "price": 20185,
-  "provisional": true,
+  "price": 19800,
+  "provisional": false,
   "variantId": 0,
   "note": "ふくせん釜・台皿・火皿・グラタン鍋・グラタン蓋・専用蒸し籠・蒸し鍋・ご飯鍋",
   "img": "p/fukusen-kama-set.webp"
@@ -18,8 +18,8 @@ window.WK_PRODUCTS = [
   "name": "レンゲ・レンゲ台",
   "code": "Z1027AA112 ／ A1025AA110",
   "size": "",
-  "price": 4015,
-  "provisional": true,
+  "price": 4400,
+  "provisional": false,
   "variantId": 0,
   "img": "p/renge-set.webp"
  },
@@ -48,8 +48,8 @@ window.WK_PRODUCTS = [
   "name": "手のひら椀／むかえ蓋 錦朱巻金彩鶴絵",
   "code": "L1184EA102",
   "size": "107×107×H80",
-  "price": 2200,
-  "provisional": true,
+  "price": 13750,
+  "provisional": false,
   "variantId": 0,
   "img": "p/tenohira.webp"
  },
@@ -59,7 +59,7 @@ window.WK_PRODUCTS = [
   "code": "M1105AA",
   "size": "40×62×H15",
   "price": 2200,
-  "provisional": true,
+  "provisional": false,
   "variantId": 0,
   "img": "p/hashi.webp"
  },
@@ -68,8 +68,8 @@ window.WK_PRODUCTS = [
   "name": "たなごころ 染付乱十草",
   "code": "Q1022AA",
   "size": "70×H80",
-  "price": 2200,
-  "provisional": true,
+  "price": 8250,
+  "provisional": false,
   "variantId": 0,
   "img": "p/tanagokoro-1.webp"
  },
@@ -78,38 +78,28 @@ window.WK_PRODUCTS = [
   "name": "たなごころ 染付地紋十草",
   "code": "Q1022AA103",
   "size": "70×H80",
-  "price": 2200,
-  "provisional": true,
+  "price": 8250,
+  "provisional": false,
   "variantId": 0,
   "img": "p/tanagokoro-4.webp"
  },
  {
   "id": "nanden",
-  "name": "なんでん鍋 黒そば",
-  "code": "Z1300RA101",
+  "name": "なんでん鍋と蓋",
+  "code": "Z1300RA101 ／ Z1301AA113",
   "size": "",
-  "price": 2200,
-  "provisional": true,
+  "price": 9900,
+  "provisional": false,
   "variantId": 0,
   "img": "p/nanden.webp"
- },
- {
-  "id": "nanden-futa",
-  "name": "なんでん鍋の蓋 染付野菜絵・特",
-  "code": "Z1301AA113",
-  "size": "",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0,
-  "img": "p/nanden-futa.webp"
  },
  {
   "id": "higoro",
   "name": "日ごろ鉢 染付乱十草",
   "code": "F1103AA",
   "size": "125×125×H53",
-  "price": 2200,
-  "provisional": true,
+  "price": 6050,
+  "provisional": false,
   "variantId": 0,
   "img": "p/higoro.webp"
  },
@@ -118,8 +108,8 @@ window.WK_PRODUCTS = [
   "name": "彩づけ鉢",
   "code": "",
   "size": "",
-  "price": 2200,
-  "provisional": true,
+  "price": 8800,
+  "provisional": false,
   "variantId": 0,
   "img": "p/saizuke.webp"
  },
@@ -128,7 +118,7 @@ window.WK_PRODUCTS = [
   "name": "寿司千代口 染錦金蛸唐草",
   "code": "",
   "size": "",
-  "price": 2200,
+  "price": 3300,
   "provisional": true,
   "variantId": 0,
   "img": "p/sushi-chiyoguchi.webp"
@@ -138,7 +128,7 @@ window.WK_PRODUCTS = [
   "name": "まがたま千代口　小 染付つたぶどう",
   "code": "M1086BA105",
   "size": "",
-  "price": 2200,
+  "price": 4950,
   "provisional": true,
   "variantId": 0,
   "img": "p/magatama-s.webp"
@@ -148,7 +138,7 @@ window.WK_PRODUCTS = [
   "name": "まがたま千代口　大 染付つたぶどう",
   "code": "M1084BA103",
   "size": "",
-  "price": 2200,
+  "price": 5500,
   "provisional": true,
   "variantId": 0,
   "img": "p/magatama-l.webp"
@@ -158,7 +148,7 @@ window.WK_PRODUCTS = [
   "name": "まがたま千代口　特小 染付ぶどう",
   "code": "M1103BA103",
   "size": "",
-  "price": 2200,
+  "price": 2640,
   "provisional": true,
   "variantId": 0,
   "img": "p/magatama-ss.webp"
@@ -218,7 +208,7 @@ window.WK_SETS = [
   "no": "其の五",
   "name": "寿司千代口・まがたま千代口とのしつらえ",
   "sub": "小皿の和音",
-  "price": 11000,
+  "price": 18590,
   "count": "5点セット",
   "items": "寿司千代口・まがたま千代口（大・小・特小）・はし千代口",
   "img": "gallery-05-720.webp",
