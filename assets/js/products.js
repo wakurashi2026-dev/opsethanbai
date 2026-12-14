@@ -10,7 +10,8 @@ window.WK_PRODUCTS = [
   "price": 20185,
   "provisional": true,
   "variantId": 0,
-  "note": "ふくせん釜・台皿・火皿・グラタン鍋・グラタン蓋・専用蒸し籠・蒸し鍋・ご飯鍋"
+  "note": "ふくせん釜・台皿・火皿・グラタン鍋・グラタン蓋・専用蒸し籠・蒸し鍋・ご飯鍋",
+  "img": "p/fukusen-kama-set.webp"
  },
  {
   "id": "renge-set",
@@ -19,7 +20,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 4015,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/renge-set.webp"
  },
  {
   "id": "dashipot",
@@ -28,7 +30,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 8800,
   "provisional": false,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/dashipot.webp"
  },
  {
   "id": "mushikago-cream",
@@ -37,7 +40,8 @@ window.WK_PRODUCTS = [
   "size": "108×108×H50",
   "price": 3300,
   "provisional": false,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/mushikago-cream.webp"
  },
  {
   "id": "mushinabe-kuroraku",
@@ -46,7 +50,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2750,
   "provisional": false,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/mushinabe-kuroraku.webp"
  },
  {
   "id": "hanabishi",
@@ -55,7 +60,8 @@ window.WK_PRODUCTS = [
   "size": "173×160×H56",
   "price": 9075,
   "provisional": false,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/hanabishi.webp"
  },
  {
   "id": "tenohira",
@@ -64,7 +70,8 @@ window.WK_PRODUCTS = [
   "size": "107×107×H80",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/tenohira.webp"
  },
  {
   "id": "hashi",
@@ -73,7 +80,8 @@ window.WK_PRODUCTS = [
   "size": "40×62×H15",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/hashi.webp"
  },
  {
   "id": "tanagokoro-1",
@@ -82,7 +90,8 @@ window.WK_PRODUCTS = [
   "size": "70×H80",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/tanagokoro-1.webp"
  },
  {
   "id": "tanagokoro-4",
@@ -91,7 +100,8 @@ window.WK_PRODUCTS = [
   "size": "70×H80",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/tanagokoro-4.webp"
  },
  {
   "id": "nanden",
@@ -100,7 +110,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/nanden.webp"
  },
  {
   "id": "nanden-futa",
@@ -109,7 +120,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/nanden-futa.webp"
  },
  {
   "id": "higoro",
@@ -118,7 +130,8 @@ window.WK_PRODUCTS = [
   "size": "125×125×H53",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/higoro.webp"
  },
  {
   "id": "saizuke",
@@ -127,7 +140,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/saizuke.webp"
  },
  {
   "id": "sushi-chiyoguchi",
@@ -136,7 +150,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/sushi-chiyoguchi.webp"
  },
  {
   "id": "magatama-s",
@@ -145,7 +160,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/magatama-s.webp"
  },
  {
   "id": "magatama-l",
@@ -154,7 +170,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/magatama-l.webp"
  },
  {
   "id": "magatama-ss",
@@ -163,7 +180,8 @@ window.WK_PRODUCTS = [
   "size": "",
   "price": 2200,
   "provisional": true,
-  "variantId": 0
+  "variantId": 0,
+  "img": "p/magatama-ss.webp"
  }
 ];
 window.WK_SETS = [
