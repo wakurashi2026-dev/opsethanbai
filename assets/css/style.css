@@ -35,10 +35,12 @@ h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
 .tag{display:inline-block;font-size:12px;line-height:1.4;color:var(--sabi);border:1px solid var(--sabi);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
 .qty{display:flex;align-items:center;gap:0;margin-top:auto}
 .btn,.qty button{font:700 14px/1 var(--head);letter-spacing:.16em;border:1px solid #a9adb3;border-radius:4px;background:#FDFDFD;color:var(--ink);cursor:pointer;min-height:44px;min-width:44px;padding:0 18px}
-.btn:hover,.qty button:hover{background:#F0F1F3}
+.btn:active,.qty button:active{background:var(--press);color:#fff}
+@media(hover:hover){.btn:hover,.qty button:hover{background:#F0F1F3}}
 .btn:active,.qty button:active{background:var(--press);color:#fff}
 .btn-solid{background:var(--gosu);color:#fff;border-color:var(--gosu)}
-.btn-solid:hover{background:#fff;color:var(--gosu)}.btn-solid:active{background:var(--press);color:#fff}
+.btn-solid:active{background:var(--press);color:#fff}
+@media(hover:hover){.btn-solid:hover{background:#fff;color:var(--gosu)}}.btn-solid:active{background:var(--press);color:#fff}
 .btn:disabled{background:#E4E5E7;border-color:#c9cbd0;color:var(--muted);cursor:not-allowed}#checkout{margin-top:18px}
 .foot-note span{white-space:nowrap}
 .qty button{padding:0;font-size:18px}.qty-n{min-width:44px;text-align:center;font-weight:500}
@@ -72,3 +74,14 @@ h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
 .foot{padding:40px 0 24px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 .copy{margin-top:8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.budget-fill{transition:none}}
+
+.card.is-sel .card-img,.card.is-sel .ph{outline:2px solid var(--sabi);outline-offset:-2px}
+.set.is-sel img{outline:2px solid var(--sabi);outline-offset:-2px}
+.budget-text{align-items:center}
+.budget-go{min-height:44px;padding:0 16px;font-size:13px;text-decoration:none;display:inline-flex;align-items:center;order:3}
+.budget-msg{flex:1 1 100%;order:2}
+@media(min-width:760px){.budget-msg{flex:1;order:2;text-align:right}.budget-go{order:3}}
+.card-meta.card-code{font-size:12px}
+@media(max-width:759px){:root{--bar-h:100px}
+.budget-text{display:grid;grid-template-columns:1fr auto;gap:0 12px}
+.budget-total{grid-column:1;grid-row:1}.budget-go{grid-column:2;grid-row:1/3;align-self:center}.budget-msg{grid-column:1;grid-row:2;flex:none}}

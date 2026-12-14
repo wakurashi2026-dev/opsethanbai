@@ -13,7 +13,7 @@
 <body>
 <header class="site-head">
   <div class="head-row">
-    <nav class="head-nav" aria-label="ページ内の目次"><a href="#choose">CHOOSE</a><a href="#sets">SET</a></nav>
+    <nav class="head-nav" aria-label="ページ内の目次"><a href="#sets">SET</a><a href="#choose">CHOOSE</a></nav>
     <a class="head-logo" href="./" aria-label="和季づき トップへ"><img src="assets/img/logo.webp" alt="和季づき" width="1280" height="480"></a>
     <a class="head-cart" href="#cart">CART<span id="head-count" aria-live="polite"></span></a>
   </div>
@@ -28,19 +28,19 @@
   </div>
 </section>
 
-<section id="choose" class="sec">
-  <div class="col col-wide">
-    <h2 class="sec-title">CHOOSE<span>うつわを選ぶ</span></h2>
-    <p class="sec-lead" data-provisional>【仮】お好きなうつわを、お好きなだけ。合計が <span data-threshold></span> 円（税込）以上で、野﨑洋光の手書きレシピと送料無料をご案内します。</p>
-    <ul class="grid" id="product-grid"></ul>
-  </div>
-</section>
-
 <section id="sets" class="sec sec-paper">
   <div class="col col-wide">
     <h2 class="sec-title">SET<span>おすすめセット</span></h2>
     <p class="sec-lead" data-provisional>【仮】選びきれないときは、六つのしつらえから。おすすめセットには、特典として野﨑洋光の本が付きます。</p>
     <ul class="sets" id="set-grid"></ul>
+  </div>
+</section>
+
+<section id="choose" class="sec">
+  <div class="col col-wide">
+    <h2 class="sec-title">CHOOSE<span>うつわを選ぶ</span></h2>
+    <p class="sec-lead" data-provisional>【仮】お好きなうつわを、お好きなだけ。合計が <span data-threshold></span> 円（税込）以上で、野﨑洋光の手書きレシピと送料無料をご案内します。</p>
+    <ul class="grid" id="product-grid"></ul>
   </div>
 </section>
 
@@ -58,7 +58,7 @@
 <div class="budget" id="budget" role="region" aria-label="予算バー">
   <div class="budget-in">
     <div class="budget-text">
-      <span class="budget-total">合計 <b id="b-total">0</b> 円<small>（税込）</small></span>
+      <span class="budget-total">合計 <b id="b-total">0</b> 円<small>（税込）</small></span><a class="btn btn-solid budget-go" href="#cart" id="b-go">カートを見る</a>
       <span class="budget-msg" id="b-msg" aria-live="polite"></span>
     </div>
     <div class="budget-track" aria-hidden="true"><div class="budget-fill" id="b-fill"></div></div>
