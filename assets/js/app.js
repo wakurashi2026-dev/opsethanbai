@@ -22,17 +22,17 @@ function total(){return Object.keys(state).reduce(function(s,k){return s+CAT[k].
 function priceHtml(x){var s=el('p','card-price',yen(x.price)+'円');s.append(el('small',null,'（税込）'));if(x.provisional)s.append(el('span','tag','仮'));return s;}
 function buildGrid(){var g=$('product-grid');P.forEach(function(x){
   var li=el('li','card');var ph;if(x.img){ph=el('img','card-img');ph.src='assets/img/'+x.img;ph.alt=x.name+'（しつらえの写真から切り出した仮の写真）';ph.width=400;ph.height=400;ph.loading='lazy';}else{ph=el('div','ph','写真準備中');ph.setAttribute('role','img');ph.setAttribute('aria-label',x.name+'の写真は準備中です');}
-  li.append(ph,el('p','card-name',x.name));
-  var meta=[x.code,x.size].filter(Boolean).join(' ／ ');if(x.note)li.append(el('p','card-meta','内容：'+x.note));if(meta)li.append(el('p','card-meta',meta));
+  li.setAttribute('data-card',x.id);li.append(ph,el('p','card-name',x.name));
+  var meta=[x.code,x.size].filter(Boolean).join(' ／ ');if(x.note)li.append(el('p','card-meta','内容：'+x.note));if(meta)li.append(el('p','card-meta card-code',meta));
   li.append(priceHtml(x));
   var slot=el('div');slot.setAttribute('data-slot',x.id);li.append(slot);g.append(li);});}
 function buildSets(){var g=$('set-grid');S.forEach(function(x){
-  var li=el('li','set');var im=el('img');im.src='assets/img/'+x.img;im.alt=x.name+'の写真';im.width=720;im.height=480;im.loading='lazy';
+  var li=el('li','set');li.setAttribute('data-card',x.id);var im=el('img');im.src='assets/img/'+x.img;im.alt=x.name+'の写真';im.width=720;im.height=480;im.loading='lazy';
   var b=el('div');b.append(el('p','set-no',x.no),el('p','set-name',x.name),el('p','set-sub',x.sub),
     el('p','set-meta',x.count+'：'+x.items),priceHtml(x),el('p','set-bonus','特典：野﨑洋光の本（仮）'));
   var slot=el('div');slot.setAttribute('data-slot',x.id);b.append(slot);li.append(im,b);g.append(li);});}
 function slot(id){return document.querySelector('[data-slot="'+id+'"]');}
-function renderSlots(){Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
+function renderSlots(){document.querySelectorAll('[data-card]').forEach(function(e){e.classList.toggle('is-sel',!!state[e.getAttribute('data-card')]);});Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
   if(state[id]){s.append(qtyCtl(id));}else{var b=el('button','btn btn-add',CAT[id].items?'このセットを選ぶ':'選ぶ');b.type='button';
     b.setAttribute('aria-label',CAT[id].name+'を選ぶ');b.onclick=function(){change(id,1);};s.append(b);}});}
 function renderCart(){var c=$('cart-body');c.textContent='';var ids=Object.keys(state);
@@ -45,7 +45,7 @@ function renderBar(){var t=total(),done=t>=C.threshold;$('b-total').textContent=
   $('b-fill').style.width=Math.min(100,t/C.threshold*100)+'%';$('budget').classList.toggle('done',done);
   $('b-msg').textContent=done?'手書きレシピと送料無料をご案内します':'あと '+yen(C.threshold-t)+' 円で、手書きレシピと送料無料';
   var n=Object.keys(state).reduce(function(s,k){return s+state[k];},0);$('head-count').textContent=n?String(n):'';
-  $('checkout').disabled=!n;}
+  $('checkout').disabled=!n;$('b-go').textContent=n?'カートを見る（'+n+'）':'カートを見る';}
 function render(){renderSlots();renderCart();renderBar();}
 function lines(){var L=[];Object.keys(state).forEach(function(id){L.push({v:CAT[id].variantId,q:state[id]});});
   if(hasSet()&&C.bookVariantId)L.push({v:C.bookVariantId,q:1});return L;}
