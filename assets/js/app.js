@@ -21,7 +21,7 @@ function hasSet(){return Object.keys(state).some(function(k){return CAT[k].items
 function total(){return Object.keys(state).reduce(function(s,k){return s+CAT[k].price*state[k];},0);}
 function priceHtml(x){var s=el('p','card-price',yen(x.price)+'円');s.append(el('small',null,'（税込）'));if(x.provisional)s.append(el('span','tag','仮'));return s;}
 function buildGrid(){var g=$('product-grid');P.forEach(function(x){
-  var li=el('li','card');var ph=el('div','ph','写真準備中');ph.setAttribute('role','img');ph.setAttribute('aria-label',x.name+'の写真は準備中です');
+  var li=el('li','card');var ph;if(x.img){ph=el('img','card-img');ph.src='assets/img/'+x.img;ph.alt=x.name+'（しつらえの写真から切り出した仮の写真）';ph.width=400;ph.height=400;ph.loading='lazy';}else{ph=el('div','ph','写真準備中');ph.setAttribute('role','img');ph.setAttribute('aria-label',x.name+'の写真は準備中です');}
   li.append(ph,el('p','card-name',x.name));
   var meta=[x.code,x.size].filter(Boolean).join(' ／ ');if(x.note)li.append(el('p','card-meta','内容：'+x.note));if(meta)li.append(el('p','card-meta',meta));
   li.append(priceHtml(x));
