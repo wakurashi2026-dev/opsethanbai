@@ -34,26 +34,6 @@ window.WK_PRODUCTS = [
   "img": "p/dashipot.webp"
  },
  {
-  "id": "mushikago-cream",
-  "name": "専用蒸し籠 クリームマット釉",
-  "code": "Z1340AA128",
-  "size": "108×108×H50",
-  "price": 3300,
-  "provisional": false,
-  "variantId": 0,
-  "img": "p/mushikago-cream.webp"
- },
- {
-  "id": "mushinabe-kuroraku",
-  "name": "蒸し鍋 黒楽風",
-  "code": "Z1339RA101",
-  "size": "",
-  "price": 2750,
-  "provisional": false,
-  "variantId": 0,
-  "img": "p/mushinabe-kuroraku.webp"
- },
- {
   "id": "hanabishi",
   "name": "花菱鉢 錦朱巻銀彩鳥獣戯画",
   "code": "K1201EA117",
