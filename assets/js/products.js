@@ -3,29 +3,30 @@
    variantId は Shopify の商品バリアント ID（数字）。ストアができたら入れる。0 のあいだは見本表示。 */
 window.WK_PRODUCTS = [
  {
+  "id": "fukusen-kama-set",
+  "name": "ふくせん釜 一式（アルミコンロ周り）",
+  "code": "Y1024AA ほか",
+  "size": "",
+  "price": 20185,
+  "provisional": true,
+  "variantId": 0,
+  "note": "ふくせん釜・台皿・火皿・グラタン鍋・グラタン蓋・専用蒸し籠・蒸し鍋・ご飯鍋"
+ },
+ {
+  "id": "renge-set",
+  "name": "レンゲ・レンゲ台",
+  "code": "Z1027AA112 ／ A1025AA110",
+  "size": "",
+  "price": 4015,
+  "provisional": true,
+  "variantId": 0
+ },
+ {
   "id": "dashipot",
   "name": "だしポットme: クリームマット",
   "code": "Z1375AA104",
   "size": "",
   "price": 8800,
-  "provisional": false,
-  "variantId": 0
- },
- {
-  "id": "fukusen-kama-set",
-  "name": "ふくせん釜 一式（ふくせん釜 黒・低い／台皿 黒柚子※彫有／火皿 黒そば）",
-  "code": "Y1024AA ／ C1187RA104 ／ Z1552RA101",
-  "size": "",
-  "price": 6435,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "gratin-nabe",
-  "name": "グラタン鍋 黒柚子",
-  "code": "Z1261RA105",
-  "size": "120×112×60",
-  "price": 3025,
   "provisional": false,
   "variantId": 0
  },
@@ -44,15 +45,6 @@ window.WK_PRODUCTS = [
   "code": "Z1339RA101",
   "size": "",
   "price": 2750,
-  "provisional": false,
-  "variantId": 0
- },
- {
-  "id": "gratin-futa",
-  "name": "グラタン蓋 白柚子つまみ朱",
-  "code": "Z1261AB101",
-  "size": "115×115×H25",
-  "price": 4125,
   "provisional": false,
   "variantId": 0
  },
@@ -97,51 +89,6 @@ window.WK_PRODUCTS = [
   "name": "たなごころ 染付地紋十草",
   "code": "Q1022AA103",
   "size": "70×H80",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "mushikago-white",
-  "name": "専用蒸し籠 白柚子",
-  "code": "Z1340AA",
-  "size": "108×108×H50",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "mushinabe-yuzu",
-  "name": "蒸し鍋 黒柚子肌",
-  "code": "Z1339RA",
-  "size": "",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "gohan-nabe",
-  "name": "ご飯鍋 黒柚子肌",
-  "code": "Z1346RA104",
-  "size": "108×108×47",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "renge",
-  "name": "レンゲ 染付吹墨錆",
-  "code": "Z1027AA112",
-  "size": "45×140×H60",
-  "price": 2200,
-  "provisional": true,
-  "variantId": 0
- },
- {
-  "id": "renge-dai",
-  "name": "レンゲ台 染付錆吹墨のみ",
-  "code": "A1025AA110",
-  "size": "55×82×H20",
   "price": 2200,
   "provisional": true,
   "variantId": 0
@@ -238,8 +185,8 @@ window.WK_SETS = [
   "name": "ふくせん釜とのしつらえ",
   "sub": "火を囲む和やかさ",
   "price": 24200,
-  "count": "10点セット",
-  "items": "ふくせん釜・ご飯鍋・蒸し鍋・グラタン鍋 ほか",
+  "count": "2点セット",
+  "items": "ふくせん釜 一式・レンゲ",
   "img": "gallery-02-720.webp",
   "provisional": false,
   "variantId": 0

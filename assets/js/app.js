@@ -23,7 +23,7 @@ function priceHtml(x){var s=el('p','card-price',yen(x.price)+'円');s.append(el(
 function buildGrid(){var g=$('product-grid');P.forEach(function(x){
   var li=el('li','card');var ph=el('div','ph','写真準備中');ph.setAttribute('role','img');ph.setAttribute('aria-label',x.name+'の写真は準備中です');
   li.append(ph,el('p','card-name',x.name));
-  var meta=[x.code,x.size].filter(Boolean).join(' ／ ');if(meta)li.append(el('p','card-meta',meta));
+  var meta=[x.code,x.size].filter(Boolean).join(' ／ ');if(x.note)li.append(el('p','card-meta','内容：'+x.note));if(meta)li.append(el('p','card-meta',meta));
   li.append(priceHtml(x));
   var slot=el('div');slot.setAttribute('data-slot',x.id);li.append(slot);g.append(li);});}
 function buildSets(){var g=$('set-grid');S.forEach(function(x){
