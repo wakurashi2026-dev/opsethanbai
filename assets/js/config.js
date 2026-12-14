@@ -13,6 +13,8 @@ window.WK_CONFIG = {
   thresholdTaxIncluded: true,
   // 特典の本（おすすめセットを選ぶと一緒にカートへ入る）。Shopify の商品バリアント ID（数字）。
   bookVariantId: 0,
+  // 最初に大きく出すおすすめセット（products.js の WK_SETS の id）。ここを書き換えれば入れ替わる（仮に其の一）。
+  featuredSetId: "set-dashi",
   // 通貨
   currency: "JPY"
 };

@@ -27,12 +27,13 @@ function buildGrid(){var g=$('product-grid');P.forEach(function(x){
   li.append(priceHtml(x));
   var slot=el('div');slot.setAttribute('data-slot',x.id);li.append(slot);g.append(li);});}
 function buildSets(){var g=$('set-grid');S.forEach(function(x){
-  var li=el('li','set');li.setAttribute('data-card',x.id);var im=el('img');im.src='assets/img/'+x.img;im.alt=x.name+'の写真';im.width=720;im.height=480;im.loading='lazy';
+  var feat=x.id===C.featuredSetId;var li=el(feat?'div':'li','set'+(feat?' set--feature':''));li.setAttribute('data-card',x.id);var im=el('img');im.src='assets/img/'+x.img;im.alt=x.name+'の写真';im.width=720;im.height=480;im.loading='lazy';
   var b=el('div');b.append(el('p','set-no',x.no),el('p','set-name',x.name),el('p','set-sub',x.sub),
     el('p','set-meta',x.count+'：'+x.items),priceHtml(x),el('p','set-bonus','特典：野﨑洋光の本（仮）'));
-  var slot=el('div');slot.setAttribute('data-slot',x.id);b.append(slot);li.append(im,b);g.append(li);});}
+  var slot=el('div');slot.setAttribute('data-slot',x.id);b.append(slot);li.append(im,b);if(feat)$('featured').append(li);else g.append(li);});
+  var d=document.querySelector('.more-sets summary');if(d)d.textContent='ほかのおすすめセット（'+g.children.length+'）';}
 function slot(id){return document.querySelector('[data-slot="'+id+'"]');}
-function renderSlots(){document.querySelectorAll('[data-card]').forEach(function(e){e.classList.toggle('is-sel',!!state[e.getAttribute('data-card')]);});Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
+function renderSlots(){var md=document.querySelector('.more-sets');if(md&&S.some(function(x){return x.id!==C.featuredSetId&&state[x.id];}))md.open=true;document.querySelectorAll('[data-card]').forEach(function(e){e.classList.toggle('is-sel',!!state[e.getAttribute('data-card')]);});Object.keys(CAT).forEach(function(id){var s=slot(id);if(!s)return;s.textContent='';
   if(state[id]){s.append(qtyCtl(id,'s'));}else{var b=el('button','btn btn-add',CAT[id].items?'このセットを選ぶ':'選ぶ');b.type='button';
     b.setAttribute('aria-label',CAT[id].name+'を選ぶ');b.setAttribute('data-add',id);b.onclick=function(){change(id,1,'s'+id+'p');};s.append(b);}});}
 function renderCart(){var c=$('cart-body');c.textContent='';var ids=Object.keys(state);
