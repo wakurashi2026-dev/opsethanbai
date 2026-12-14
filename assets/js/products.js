@@ -85,8 +85,8 @@ window.WK_PRODUCTS = [
  },
  {
   "id": "nanden",
-  "name": "なんでん鍋と蓋",
-  "code": "Z1300RA101 ／ Z1301AA113",
+  "name": "なんでん鍋 黒そば",
+  "code": "Z1300RA101",
   "size": "",
   "price": 9900,
   "provisional": false,
